@@ -22,8 +22,8 @@ services:
     depends_on:
       - postgres                     
     environment: 
- 
-      DATABASE_URL: postgresql://postgres:postgres@postgres:5433/kwoller
+        JWT_SECRET: "secretkey"
+        DATABASE_URL: postgresql://postgres:postgres@postgres:5432/kwoller
  
   frontend:
     build: ./frontend               

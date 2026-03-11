@@ -1,0 +1,1 @@
+export { RegisterDetailsPage } from './RegisterDetailsPage';

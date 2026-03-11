@@ -1,0 +1,35 @@
+.btn {
+  padding: 18px 36px;
+  font-family: Gilroy, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* Blue variant */
+.btn--blue {
+  background: var(--color-blue-500);
+  color: white;
+}
+.btn--blue:hover {
+  background: var(--color-blue-300);
+}
+.btn--blue:active {
+  background: var(--color-blue-700);
+}
+
+/* Gray variant */
+.btn--gray {
+  background: var(--color-gray-200);
+  color: #1a1a1a;
+}
+.btn--gray:hover {
+  background: var(--color-gray-100);
+}
+.btn--gray:active {
+  background: var(--color-gray-200);
+}

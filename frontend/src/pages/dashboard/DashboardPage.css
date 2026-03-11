@@ -1,0 +1,121 @@
+.dashboard-page {
+  min-height: calc(100vh - 72px);
+  background: #E7EAFA;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.dashboard-card {
+  width: 900px;
+  max-width: calc(100% - 32px);
+  background: #fff;
+  border-radius: 48px;
+  box-shadow: 0px 0px 16px 0px #00000014;
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dashboard-card__title {
+  margin: 0;
+  font-family: Montserrat, sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 28px;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.dashboard-card__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dashboard-card__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border: 1px solid #BCC3D080;
+  border-radius: 16px;
+  background: #F2F3F7;
+  font-family: Montserrat, sans-serif;
+}
+
+.dashboard-card__row-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dashboard-card__name {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  color: #1a1a1a;
+}
+
+.dashboard-card__email {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #626C77;
+}
+
+.dashboard-card__delete {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  display: grid;
+  place-items: center;
+}
+
+.dashboard-card__delete img {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.dashboard-card__logout {
+  align-self: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-family: Montserrat, sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 16px;
+  text-transform: uppercase;
+  color: #2662F3;
+  padding: 8px 12px;
+}
+
+.dashboard-card__error {
+  font-family: Montserrat, sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #D14343;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .dashboard-page {
+    align-items: stretch;
+    padding: 0;
+  }
+
+  .dashboard-card {
+    width: 100%;
+    max-width: none;
+    border-radius: 0;
+    padding: 24px 20px;
+  }
+}

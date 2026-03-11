@@ -1,0 +1,74 @@
+.login-page {
+  min-height: calc(100vh - 72px);
+  background: #E7EAFA;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.login-card {
+  width: 536px;
+  background: #fff;
+  border-radius: 48px;
+  box-shadow: 0px 0px 16px 0px #00000014;
+  padding: 56px 68px 40px 68px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card__title {
+  margin: 0 0 24px 0;
+  font-family: Montserrat, sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 36px;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.login-card__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-card__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.login-card__btn {
+  width: 100%;
+  font-family: Montserrat, sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 12px !important;
+  line-height: 16px !important;
+}
+
+.login-card__error {
+  margin-top: 10px;
+  font-family: Montserrat, sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #D14343;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .login-page {
+    align-items: flex-end;
+    padding: 24px 0 0;
+  }
+
+  .login-card {
+    width: 100%;
+    max-width: none;
+    padding: 24px 20px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+}

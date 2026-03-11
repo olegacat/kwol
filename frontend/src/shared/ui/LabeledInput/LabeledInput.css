@@ -1,0 +1,57 @@
+.ui-labeled-input {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.ui-labeled-input__label {
+  font-family: Montserrat, sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: #626C77;
+  padding-bottom: 4px;
+}
+
+.ui-labeled-input__input {
+  height: 60px;
+  background: #F2F3F7;
+  padding: 18px 12px;
+  border: 1px solid #BCC3D080;
+  border-radius: 16px;
+  font-family: Montserrat, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #626C77;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ui-labeled-input__input::placeholder {
+  color: #626C77;
+}
+
+.ui-labeled-input__input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #2662F3;
+}
+
+.ui-labeled-input__input--error {
+  border-color: #D14343;
+}
+
+.ui-labeled-input__error {
+  margin-top: 6px;
+  font-family: Montserrat, sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  color: #D14343;
+}
+
+@media (max-width: 640px) {
+  .ui-labeled-input__input {
+    font-size: 17px;
+  }
+}

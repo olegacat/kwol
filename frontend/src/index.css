@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+:root {
+
+  --color-blue-500: #2662F3;
+  --color-blue-300: #709AFE;
+  --color-blue-700: #1450E0;
+
+  --color-gray-200: #E7EBF2;
+  --color-gray-100: #F4F5F7;
+
+  --page-bg: #E7EAFA;
+  --card-shadow: 0px 0px 16px 0px #00000014;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Montserrat, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
